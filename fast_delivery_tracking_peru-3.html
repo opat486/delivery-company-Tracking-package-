@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fast Delivery Company Worldwide</title>
+<style>
+body{margin:0;font-family:Arial;background:#f2f5f9;color:#172033}header{background:#071a3a;color:white;text-align:center;padding:24px}header span{color:#e5a21a}.wrap{max-width:850px;margin:20px auto;padding:15px}.card{background:white;padding:20px;border-radius:15px;margin:15px 0;box-shadow:0 4px 18px #0001}.title{background:#071a3a;color:white;text-align:center;padding:12px;border-radius:9px;font-weight:bold;margin-bottom:15px}input,button{width:100%;padding:14px;margin:6px 0;border-radius:9px;box-sizing:border-box}input{border:1px solid #ccd5e2;font-size:16px}button{border:0;background:#1457d9;color:white;font-weight:bold;font-size:16px}.hidden{display:none}.error{color:#b42318;font-weight:bold;display:none}.status{display:inline-block;background:#dff5e7;color:#08753b;padding:10px 18px;border-radius:20px;font-weight:bold}.location{background:#e8f4ff;border:1px solid #b9dcfa;padding:15px;border-radius:10px;text-align:center;margin-top:15px}.location h2{color:#1457d9}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.item{background:#f7f9fc;padding:12px;border-radius:8px}.label{font-size:12px;color:#64748b;font-weight:bold;margin-bottom:4px}.value{font-weight:bold}.timeline{border-left:3px solid #1457d9;padding-left:18px}.event{margin:18px 0}.current{color:#1457d9;font-weight:bold}.pending{color:#64748b}.package{width:100%;max-height:350px;object-fit:contain}footer{background:#071a3a;color:white;text-align:center;padding:25px}@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>🚚 FAST DELIVERY COMPANY <span>WORLDWIDE</span> 📦</h1><p>FAST • RELIABLE • SAFE • WORLDWIDE</p></header>
+<div class="wrap">
+<div class="card"><div class="title">TRACK YOUR PACKAGE</div><input id="num" placeholder="Tracking number"><input id="pin" placeholder="Tracking PIN"><button onclick="track()">TRACK PACKAGE</button><p id="err" class="error">Tracking number or PIN is incorrect.</p></div>
+<div id="result" class="hidden">
+<div class="card"><div class="title">CURRENT STATUS</div><center><span class="status">🚚 IN TRANSIT</span><div class="location"><div class="label">CURRENT PACKAGE LOCATION</div><h2>📍 Peru</h2><p>Your package is currently in transit through Peru.</p></div><h3>Estimated Delivery</h3><h2>13/11/2026</h2></center></div>
+<div class="card"><div class="title">TRACKING CODE</div><div class="grid"><div class="item"><div class="label">TRACKING NUMBER</div><div class="value">FDW-US-2026-8F47K2</div></div><div class="item"><div class="label">TRACKING PIN</div><div class="value">739284</div></div></div></div>
+<div class="card"><div class="title">SHIPMENT DETAILS</div><div class="grid">
+<div class="item"><div class="label">RECEIVER</div><div class="value">Maria Elizabeth</div></div><div class="item"><div class="label">RECEIVER NUMBER</div><div class="value">+56 944714740</div></div>
+<div class="item"><div class="label">RECEIVER ADDRESS</div><div class="value">Maturana Numero</div></div><div class="item"><div class="label">SENDER</div><div class="value">Dave Clinton</div></div>
+<div class="item"><div class="label">SENDER ADDRESS</div><div class="value">Los Angeles, California, United States</div></div><div class="item"><div class="label">PACKAGE TYPE</div><div class="value">Parcel / Document</div></div>
+<div class="item"><div class="label">WEIGHT</div><div class="value">2.45 kg</div></div><div class="item"><div class="label">DEPARTURE</div><div class="value">12/3/2026</div></div>
+<div class="item"><div class="label">ARRIVING</div><div class="value">13/11/2026</div></div></div></div>
+<div class="card"><div class="title">ORIGIN & DESTINATION</div><div class="grid"><div class="item"><div class="label">ORIGIN</div><div class="value">🇺🇸 Los Angeles, California, United States</div></div><div class="item"><div class="label">DESTINATION</div><div class="value">📍 Maturana Numero</div></div></div></div>
+<div class="card"><div class="title">PACKAGE IMAGE</div><img src="package.jpg" class="package" alt="Shipment package"></div>
+<div class="card"><div class="title">TRACKING HISTORY</div><div class="timeline">
+<div class="event">✓ Shipment information received<br><small>Los Angeles, CA, United States · 12/3/2026 — 08:30 AM</small></div>
+<div class="event">✓ Package picked up<br><small>Los Angeles, CA, United States · 12/3/2026 — 02:15 PM</small></div>
+<div class="event">✓ Departed origin facility<br><small>Los Angeles, CA, United States · 12/4/2026 — 09:45 AM</small></div>
+<div class="event current">🚚 IN TRANSIT — CURRENT LOCATION: PERU<br><small>Package is currently moving through Peru · 12/6/2026 — 10:20 AM</small></div>
+<div class="event pending">○ Out for delivery<br><small>Pending — Expected 13/11/2026</small></div>
+<div class="event pending">○ Delivered<br><small>Pending — Expected 13/11/2026</small></div>
+</div></div>
+</div></div>
+<footer>🚚 <b>FAST DELIVERY COMPANY WORLDWIDE</b> 📦<br><br>Worldwide Shipping • Secure • Fast • Reliable</footer>
+<script>
+function track(){let n=document.getElementById('num').value.trim().toUpperCase(),p=document.getElementById('pin').value.trim();let ok=n==='FDW-US-2026-8F47K2'&&p==='739284';document.getElementById('result').classList.toggle('hidden',!ok);document.getElementById('err').style.display=ok?'none':'block'}
+</script></body></html>
